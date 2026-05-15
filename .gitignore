@@ -1,0 +1,5 @@
+output/.temp/
+*.pyc
+__pycache__/
+.env
+.dmap/secrets/

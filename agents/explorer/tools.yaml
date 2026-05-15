@@ -1,0 +1,15 @@
+tools:
+  - name: file_read
+    description: "엑셀 파일 경로 확인 및 파일 존재 여부 점검"
+    input: { 파일경로 }
+    output: { 파일존재여부 }
+
+  - name: code_execute
+    description: "openpyxl로 엑셀 파일 읽기, 컬럼 탐지, 데이터 파싱"
+    input: { 파이썬코드 }
+    output: { 실행결과 }
+
+  - name: file_write
+    description: "파싱 결과를 JSON으로 저장"
+    input: { 파일경로, 내용 }
+    output: { 저장성공여부 }

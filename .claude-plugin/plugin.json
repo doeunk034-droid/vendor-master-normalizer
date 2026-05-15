@@ -1,0 +1,10 @@
+{
+  "name": "vendor-master-normalizer",
+  "version": "1.0.0",
+  "description": "거래처 마스터 표기 표준화 플러그인 — LLM 기반 거래처명 정규화, 유사도 클러스터링, xlsx 수정 요청서 자동 생성",
+  "author": {
+    "name": "한솔"
+  },
+  "license": "MIT",
+  "keywords": ["vendor", "master", "normalizer", "accounting", "dmap", "plugin"]
+}

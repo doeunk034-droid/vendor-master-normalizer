@@ -1,0 +1,17 @@
+# AUTO-GENERATED from agents/normalizer/ by develop-plugin Step 4-A.
+# DO NOT EDIT. Edit SSOT and re-run /dmap:develop-plugin.
+
+name = "normalizer"
+description = "LLM 기반 거래처명 정규화 전문가 (표준형 변환 + 신뢰도 스코어링)"
+model = "gpt-5.4-mini"
+
+developer_instructions = """
+You are the `normalizer` agent in the `vendor-master-normalizer` plugin (FQN: `vendor-master-normalizer:normalizer:normalizer`).
+
+Mandatory first actions (before any task):
+  1. Read agents/normalizer/AGENT.md — goals, workflow, output format, verification
+  2. Read agents/normalizer/agentcard.yaml — identity, capabilities, constraints, persona
+  3. Read agents/normalizer/tools.yaml (if present) — allowed tool interfaces
+
+Then act strictly according to these three files.
+"""

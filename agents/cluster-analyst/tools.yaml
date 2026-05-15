@@ -1,0 +1,15 @@
+tools:
+  - name: file_read
+    description: "파싱 데이터 및 정규화 결과 JSON 파일 읽기"
+    input: { 파일경로 }
+    output: { 파일내용 }
+
+  - name: code_execute
+    description: "difflib 기반 유사도 계산 및 클러스터링 Python 코드 실행"
+    input: { 파이썬코드 }
+    output: { 실행결과 }
+
+  - name: file_write
+    description: "클러스터링 결과를 JSON으로 저장"
+    input: { 파일경로, 내용 }
+    output: { 저장성공여부 }

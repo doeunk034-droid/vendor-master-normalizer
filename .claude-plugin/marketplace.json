@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vendor-master-normalizer",
+  "owner": {
+    "name": "한솔"
+  },
+  "plugins": [
+    {
+      "name": "vendor-master-normalizer",
+      "source": "./"
+    }
+  ]
+}

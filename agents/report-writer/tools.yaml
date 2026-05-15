@@ -1,0 +1,15 @@
+tools:
+  - name: file_read
+    description: "정규화 결과 및 클러스터 데이터 JSON 파일 읽기"
+    input: { 파일경로 }
+    output: { 파일내용 }
+
+  - name: file_write
+    description: "xlsx 빌드 스크립트(build.py) 작성"
+    input: { 파일경로, 내용 }
+    output: { 저장성공여부 }
+
+  - name: code_execute
+    description: "빌드 스크립트 실행하여 xlsx 파일 생성"
+    input: { 커맨드 }
+    output: { 실행결과, 종료코드 }
